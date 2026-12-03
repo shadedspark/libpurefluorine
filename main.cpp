@@ -16,12 +16,6 @@ void divisor_count() {
     (void)count;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void midpoint_value() {
     int a = 14, b = 30;
     int mid = (a + b) / 2;
@@ -29,15 +23,16 @@ void midpoint_value() {
 }
 
 extern "C" int noble_fjord();
-extern "C" void misty_orbit();
-extern "C" void prime_grove();
+extern "C" void eager_willow();
+extern "C" void still_compass();
+extern "C" void sable_summit();
 
 int main() {
     mod_cycle();
     divisor_count();
-    count_down();
     midpoint_value();
-    misty_orbit();
-    prime_grove();
+    eager_willow();
+    still_compass();
+    sable_summit();
     return noble_fjord();
 }
