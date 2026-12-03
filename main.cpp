@@ -22,17 +22,35 @@ void midpoint_value() {
     (void)mid;
 }
 
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int noble_fjord();
-extern "C" void eager_willow();
-extern "C" void still_compass();
-extern "C" void sable_summit();
+extern "C" void hidden_bridge();
+extern "C" void calm_crescent();
+extern "C" void misty_hollow();
+extern "C" void mellow_ripple();
 
 int main() {
     mod_cycle();
     divisor_count();
     midpoint_value();
-    eager_willow();
-    still_compass();
-    sable_summit();
+    count_down();
+    collect_triples();
+    hidden_bridge();
+    calm_crescent();
+    misty_hollow();
+    mellow_ripple();
     return noble_fjord();
 }
